@@ -1,0 +1,1310 @@
+<!DOCTYPE html>
+<!-- saved from url=(0132)blob:https://39o05176907vh11aait0cu9hjwe6gf276izs6y449lu41tx4y4-h842232647.scf.usercontent.goog/2858725b-6aaa-4019-bbfb-0bb68b498f70 -->
+<html lang="th"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImQ4ZWQ3YTU3YzkyMTgwYzk0YjI2MzE3ZjMzYjY5MWE4MWRlNzYzNTEiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMjU0OTc0OTQ3MjM3Nzk1NTcwNiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiI5M2M2ZmIxMDlmODEtSW50ZXJhY3RpdmVfVXNlcl9TZWFyY2hfTWFudWFsX1RILmh0bWwtMjU4In0sImV4cCI6MTc2NTg2MTEwNCwiaWF0IjoxNzY1ODU3NTA0LCJhbGciOiJSUzI1NiJ9.Ym0x7Ya_obO2I40plTEkD9F1nl-pTvjoTd5oyVc1AUcc1akn2ubTK-FVAIItds9X-A_v2AYXjXhRfZESsdN5Y_kKgx_iK8mLdVy2wBkfGwIjvJ58j2S4upbnlzKTSTUWOcXx5ntVWUUogZzNM0roINyamx1x34o6oWCsi6B9Pt50TP_oNFZwYOomqsb4yTFVb0mXwzu7ibmTTb7LyRykvguQNlOoH4wH__odKjc2jslTXe7bYXIhu9Hcr0I_ww56BmFYpiTG1aGsyL0c7PVnTeqlhVHHnoUNeX5EbPc1TQ9JHYxTANCUeJTyGaZwpDl6nNpIfdReLDPW462d0vzG5w","93c6fb109f81-Interactive_User_Search_Manual_TH.html-258")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คู่มือเชิงโต้ตอบ: การค้นหาผู้ใช้ (Interactive User Search Manual)</title>
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    
+    <!-- Chosen Palette: Professional Software Blue (mimicking the source UI) -->
+    <!-- Primary: #3B82F6 (Blue-500), Secondary: #E5E7EB (Gray-200), Background: #F3F4F6 (Gray-100), Text: #1F2937 (Gray-800) -->
+    
+    <!-- Application Structure Plan: 
+         The app is designed as an "Interactive Learning Module" rather than a static document.
+         1. **Navigation Bar**: Quick access to three main modes: Learning (Process Overview), Simulation (Try It Yourself), and Analysis (Data Insights).
+         2. **Learning Mode (Step-by-Step)**: Breaks down the 4 steps from the manual into card-based instruction with clear navigation cues.
+         3. **Simulation Mode (The Core)**: Recreates the software interface using HTML/Tailwind. Users can actually click "Find", type in filter boxes, and see the table update. This promotes "learning by doing" (Goal: Engagement).
+         4. **Analysis Mode**: Takes the sample data visible in the screenshot and visualizes it using Chart.js to show workforce distribution. This adds value beyond the manual by showing *what* kind of data is being managed (Goal: Inform/Compare).
+         5. **Help & Resources**: A searchable list of the help topics mentioned in the report.
+    -->
+
+    <!-- Visualization & Content Choices:
+         1. **Interactive Mock UI (HTML/JS)**: Replaces static screenshots. Allows users to experience the "Find" and "Filter" logic described in text.
+         2. **Dynamic Table**: Displays the user records extracted from the PDF image. Demonstrates the "grouping" and "filtering" capabilities mentioned.
+         3. **Doughnut Chart (Chart.js)**: Visualizes "User Type Distribution" (Crew vs Vessel vs Office) based on the report's sample data. Justification: Provides immediate context on the system's scope.
+         4. **Bar Chart (Chart.js)**: Visualizes "Rank Distribution". Justification: Shows the variety of roles mentioned in the report data.
+         5. **Confirmation**: No SVG or Mermaid used. All icons are unicode or CSS shapes. Charts are Canvas.
+    -->
+
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+        }
+        .software-ui-header {
+            background: linear-gradient(to bottom, #E0F2FE, #BFDBFE);
+            border-bottom: 1px solid #93C5FD;
+        }
+        .software-toolbar-btn {
+            transition: all 0.2s;
+        }
+        .software-toolbar-btn:hover {
+            background-color: #DBEAFE;
+            border: 1px solid #60A5FA;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.top-0{top:0px}.z-10{z-index:10}.z-50{z-index:50}.col-span-2{grid-column:span 2 / span 2}.col-span-3{grid-column:span 3 / span 3}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mr-2{margin-right:0.5rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-24{height:6rem}.h-4{height:1rem}.h-full{height:100%}.min-h-\[400px\]{min-height:400px}.min-h-screen{min-height:100vh}.w-4{width:1rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-7xl{max-width:80rem}.flex-grow{flex-grow:1}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.space-x-1 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.25rem * var(--tw-space-x-reverse));margin-left:calc(0.25rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-gray-200 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(229 231 235 / var(--tw-divide-opacity, 1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-t{border-top-left-radius:0.25rem;border-top-right-radius:0.25rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-b-4{border-bottom-width:4px}.border-l{border-left-width:1px}.border-l-4{border-left-width:4px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-blue-300{--tw-border-opacity:1;border-color:rgb(147 197 253 / var(--tw-border-opacity, 1))}.border-blue-500{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.border-blue-600{--tw-border-opacity:1;border-color:rgb(37 99 235 / var(--tw-border-opacity, 1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.border-green-500{--tw-border-opacity:1;border-color:rgb(34 197 94 / var(--tw-border-opacity, 1))}.border-purple-500{--tw-border-opacity:1;border-color:rgb(168 85 247 / var(--tw-border-opacity, 1))}.border-transparent{border-color:transparent}.border-yellow-200{--tw-border-opacity:1;border-color:rgb(254 240 138 / var(--tw-border-opacity, 1))}.border-yellow-300{--tw-border-opacity:1;border-color:rgb(253 224 71 / var(--tw-border-opacity, 1))}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-blue-400{--tw-bg-opacity:1;background-color:rgb(96 165 250 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-gray-200{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.bg-gray-300{--tw-bg-opacity:1;background-color:rgb(209 213 219 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-gray-800{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-teal-600{--tw-bg-opacity:1;background-color:rgb(13 148 136 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-yellow-100{--tw-bg-opacity:1;background-color:rgb(254 249 195 / var(--tw-bg-opacity, 1))}.bg-yellow-50{--tw-bg-opacity:1;background-color:rgb(254 252 232 / var(--tw-bg-opacity, 1))}.bg-opacity-50{--tw-bg-opacity:0.5}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-blue-600{--tw-gradient-from:#2563eb var(--tw-gradient-from-position);--tw-gradient-to:rgb(37 99 235 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-blue-500{--tw-gradient-to:#3b82f6 var(--tw-gradient-to-position)}.p-0\.5{padding:0.125rem}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-1{padding-bottom:0.25rem}.pb-2{padding-bottom:0.5rem}.pl-1{padding-left:0.25rem}.pr-4{padding-right:1rem}.pt-2{padding-top:0.5rem}.text-center{text-align:center}.font-sans{font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-6xl{font-size:3.75rem;line-height:1}.text-\[10px\]{font-size:10px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.tracking-wide{letter-spacing:0.025em}.text-blue-100{--tw-text-opacity:1;color:rgb(219 234 254 / var(--tw-text-opacity, 1))}.text-blue-200{--tw-text-opacity:1;color:rgb(191 219 254 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-indigo-200{--tw-text-opacity:1;color:rgb(199 210 254 / var(--tw-text-opacity, 1))}.text-red-100{--tw-text-opacity:1;color:rgb(254 226 226 / var(--tw-text-opacity, 1))}.text-teal-200{--tw-text-opacity:1;color:rgb(153 246 228 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-800{--tw-text-opacity:1;color:rgb(133 77 14 / var(--tw-text-opacity, 1))}.opacity-20{opacity:0.2}.opacity-50{opacity:0.5}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-blue-300:hover{--tw-border-opacity:1;border-color:rgb(147 197 253 / var(--tw-border-opacity, 1))}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-400:hover{--tw-bg-opacity:1;background-color:rgb(156 163 175 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-50:hover{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.hover\:bg-yellow-200:hover{--tw-bg-opacity:1;background-color:rgb(254 240 138 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-100:hover{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.hover\:text-blue-500:hover{--tw-text-opacity:1;color:rgb(59 130 246 / var(--tw-text-opacity, 1))}.hover\:text-blue-600:hover{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.hover\:text-red-200:hover{--tw-text-opacity:1;color:rgb(254 202 202 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:shadow-md:hover{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus\:border-blue-500:focus{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 768px){.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style></head>
+<body class="bg-gray-100 text-gray-800 min-h-screen flex flex-col">
+
+    <!-- Main Application Container -->
+    <div id="app" class="flex-grow flex flex-col max-w-7xl mx-auto w-full shadow-xl bg-white min-h-screen">
+        
+        <!-- Header Section -->
+        <header class="bg-blue-600 text-white p-6 shadow-md">
+            <h1 class="text-3xl font-bold mb-2">ระบบการจัดการผู้ใช้: คู่มือเชิงโต้ตอบ</h1>
+            <p class="text-blue-100 text-lg">เรียนรู้ ค้นหา และวิเคราะห์ข้อมูลผู้ใช้ในระบบตามเอกสาร "Searching for a User"</p>
+        </header>
+
+        <!-- Main Navigation -->
+        <nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
+            <div class="flex overflow-x-auto">
+                <button onclick="switchTab(&#39;overview&#39;)" id="nav-overview" class="nav-btn px-6 py-4 font-semibold text-blue-600 border-b-4 border-blue-600 focus:outline-none whitespace-nowrap hover:bg-gray-50 transition">
+                    📖 ภาพรวมขั้นตอน (Overview)
+                </button>
+                <button onclick="switchTab(&#39;simulation&#39;)" id="nav-simulation" class="nav-btn px-6 py-4 font-semibold text-gray-500 hover:text-blue-600 border-b-4 border-transparent hover:border-blue-300 focus:outline-none whitespace-nowrap transition">
+                    💻 จำลองการใช้งาน (Simulation)
+                </button>
+                <button onclick="switchTab(&#39;analysis&#39;)" id="nav-analysis" class="nav-btn px-6 py-4 font-semibold text-gray-500 hover:text-blue-600 border-b-4 border-transparent hover:border-blue-300 focus:outline-none whitespace-nowrap transition">
+                    📊 วิเคราะห์ข้อมูล (Analysis)
+                </button>
+                <button onclick="switchTab(&#39;help&#39;)" id="nav-help" class="nav-btn px-6 py-4 font-semibold text-gray-500 hover:text-blue-600 border-b-4 border-transparent hover:border-blue-300 focus:outline-none whitespace-nowrap transition">
+                    ❓ ช่วยเหลือ (Help)
+                </button>
+            </div>
+        </nav>
+
+        <!-- Content Area -->
+        <main class="flex-grow p-6 bg-gray-50">
+
+            <!-- SECTION 1: OVERVIEW (Learning Mode) -->
+            <div id="view-overview" class="view-section space-y-6 animate-fade-in">
+                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-blue-500">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">ยินดีต้อนรับสู่โมดูลการเรียนรู้</h2>
+                    <p class="text-gray-600 mb-4">
+                        ในส่วนนี้ คุณจะได้เรียนรู้กระบวนการค้นหาระเบียนผู้ใช้ (User Records) ที่มีอยู่ในระบบ โดยอ้างอิงจากคู่มือ "Searching for a User"
+                        การค้นหาที่มีประสิทธิภาพจะช่วยให้คุณเข้าถึงข้อมูลพนักงาน ลูกเรือ และเจ้าหน้าที่สำนักงานได้อย่างรวดเร็ว
+                    </p>
+                    <div class="bg-blue-50 p-4 rounded text-blue-800 text-sm">
+                        <strong>การนำทางหน้าจอ:</strong> หน้าหลัก (Home) ➔ การดูแลระบบ (Administration) ➔ จัดการผู้ใช้ (Manage Users) ➔ แท็บทั่วไป (General tab)
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <!-- Step 1 -->
+                    <div class="bg-white p-5 rounded-lg shadow hover:shadow-md transition cursor-pointer" onclick="switchTab(&#39;simulation&#39;)">
+                        <div class="text-4xl mb-3">1️⃣</div>
+                        <h3 class="font-bold text-lg mb-2">เข้าสู่เมนู</h3>
+                        <p class="text-sm text-gray-600">ไปที่โมดูล <strong>Administration</strong> แล้วเลือก <strong>Manage Users</strong> หน้าจอผู้ใช้จะปรากฏขึ้น</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="bg-white p-5 rounded-lg shadow hover:shadow-md transition cursor-pointer" onclick="switchTab(&#39;simulation&#39;)">
+                        <div class="text-4xl mb-3">2️⃣</div>
+                        <h3 class="font-bold text-lg mb-2">เริ่มการค้นหา</h3>
+                        <p class="text-sm text-gray-600">คลิกปุ่ม <strong>Find 🔍</strong> เพื่อเรียกดูรายการผู้ใช้ทั้งหมดที่มีอยู่ในระบบ</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="bg-white p-5 rounded-lg shadow hover:shadow-md transition cursor-pointer" onclick="switchTab(&#39;simulation&#39;)">
+                        <div class="text-4xl mb-3">3️⃣</div>
+                        <h3 class="font-bold text-lg mb-2">กรองข้อมูล</h3>
+                        <p class="text-sm text-gray-600">พิมพ์คำค้นหาในช่องคอลัมน์แล้วกด <strong>Enter</strong> เพื่อจำกัดผลลัพธ์ให้แคบลง</p>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="bg-white p-5 rounded-lg shadow hover:shadow-md transition cursor-pointer" onclick="switchTab(&#39;simulation&#39;)">
+                        <div class="text-4xl mb-3">4️⃣</div>
+                        <h3 class="font-bold text-lg mb-2">ดูรายละเอียด</h3>
+                        <p class="text-sm text-gray-600"><strong>ดับเบิลคลิก</strong> ที่แถวของรายชื่อผู้ใช้เพื่อเปิดดูหรือแก้ไขข้อมูลโดยละเอียด</p>
+                    </div>
+                </div>
+
+                <div class="mt-8 text-center">
+                    <button onclick="switchTab(&#39;simulation&#39;)" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transform transition hover:scale-105">
+                        ทดลองใช้งานระบบจำลอง (Start Simulation) ➔
+                    </button>
+                </div>
+            </div>
+
+            <!-- SECTION 2: SIMULATION (Interactive UI) -->
+            <div id="view-simulation" class="view-section hidden space-y-6">
+                <div class="bg-white p-6 rounded-lg shadow-sm mb-4">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-2">จำลองการค้นหา (System Simulation)</h2>
+                    <p class="text-gray-600">
+                        ลองโต้ตอบกับอินเทอร์เฟซจำลองด้านล่าง ลองคลิกปุ่ม <strong>Find</strong> พิมพ์ชื่อในช่องค้นหา แล้วกด Enter หรือคลิกที่รายชื่อ
+                    </p>
+                </div>
+
+                <!-- Simulation Container -->
+                <div class="border-2 border-gray-300 rounded-lg overflow-hidden shadow-2xl bg-gray-100 font-sans text-sm">
+                    
+                    <!-- Mock Window Title -->
+                    <div class="bg-blue-400 text-white px-4 py-1 flex justify-between items-center text-xs">
+                        <span>User - Administration System</span>
+                        <div class="space-x-2">
+                            <span class="cursor-pointer">_</span>
+                            <span class="cursor-pointer">□</span>
+                            <span class="cursor-pointer text-red-100 hover:text-white">✕</span>
+                        </div>
+                    </div>
+
+                    <!-- Mock Toolbar (Tabs) -->
+                    <div class="bg-white border-b border-gray-200 px-2 pt-2 flex space-x-1 text-gray-600">
+                        <div class="bg-blue-50 border-t border-l border-r border-gray-200 px-4 py-1 rounded-t text-blue-700 font-bold text-xs">Home</div>
+                        <div class="px-4 py-1 text-xs hover:bg-gray-50 cursor-pointer">Help</div>
+                    </div>
+
+                    <!-- Mock Ribbon/Action Bar -->
+                    <div class="software-ui-header p-2 flex items-center space-x-4 h-24">
+                        <!-- Navigation Group -->
+                        <div class="flex flex-col items-center border-r border-blue-300 pr-4">
+                            <div class="flex space-x-2 mb-1">
+                                <button class="software-toolbar-btn p-1 rounded text-gray-500" title="Back">⬅</button>
+                                <button class="software-toolbar-btn p-1 rounded text-gray-500" title="Next">➡</button>
+                            </div>
+                            <span class="text-[10px] text-gray-500">Navigation</span>
+                        </div>
+                        
+                        <!-- Operations Group -->
+                        <div class="flex flex-col items-center border-r border-blue-300 pr-4">
+                            <div class="flex space-x-2 mb-1">
+                                <div class="flex flex-col items-center cursor-pointer software-toolbar-btn p-1 rounded">
+                                    <span class="text-lg">📄</span>
+                                    <span class="text-[10px]">New</span>
+                                </div>
+                                <div class="flex flex-col items-center cursor-pointer software-toolbar-btn p-1 rounded">
+                                    <span class="text-lg">💾</span>
+                                    <span class="text-[10px]">Save</span>
+                                </div>
+                                <div class="flex flex-col items-center cursor-pointer software-toolbar-btn p-1 rounded opacity-50">
+                                    <span class="text-lg">🗑</span>
+                                    <span class="text-[10px]">Delete</span>
+                                </div>
+                            </div>
+                            <span class="text-[10px] text-gray-500">Standard Operations</span>
+                        </div>
+
+                        <!-- Find Group (Active) -->
+                        <div class="flex flex-col items-center">
+                            <div class="flex space-x-2 mb-1">
+                                <div class="flex flex-col items-center cursor-pointer software-toolbar-btn p-1 rounded">
+                                    <span class="text-lg">🖨</span>
+                                    <span class="text-[10px]">Print</span>
+                                </div>
+                                <button id="sim-find-btn" onclick="toggleFind()" class="flex flex-col items-center cursor-pointer software-toolbar-btn p-2 rounded bg-yellow-100 border border-yellow-300 shadow-sm hover:bg-yellow-200 transform active:scale-95 transition">
+                                    <span class="text-2xl">🔍</span>
+                                    <span class="text-[10px] font-bold text-gray-700">Find</span>
+                                </button>
+                            </div>
+                            <span class="text-[10px] text-gray-500">Print and Find</span>
+                        </div>
+                    </div>
+
+                    <!-- Filter Bar & Grid Area -->
+                    <div class="bg-white min-h-[400px] flex flex-col relative">
+                        
+                        <!-- Initial State Message -->
+                        <div id="grid-overlay" class="absolute inset-0 flex items-center justify-center bg-gray-50 z-10 text-gray-400 flex-col">
+                            <div class="text-6xl mb-4">🔍</div>
+                            <p class="text-lg font-medium">Click the "Find" button above to load User Records</p>
+                            <p class="text-sm">(คลิกปุ่ม Find ด้านบนเพื่อโหลดข้อมูล)</p>
+                        </div>
+
+                        <!-- Grid Content (Hidden initially) -->
+                        <div id="grid-content" class="flex flex-col h-full opacity-20 pointer-events-none transition-opacity duration-300">
+                            <!-- Group By Header -->
+                            <div class="bg-gray-200 p-1 text-gray-500 text-xs italic border-b border-gray-300">
+                                Drag a column header here to group the data according to that field
+                            </div>
+
+                            <!-- Column Headers with Filter Inputs -->
+                            <div class="bg-gray-100 border-b border-gray-300 grid grid-cols-12 gap-1 p-1 text-xs font-bold text-gray-700 items-end">
+                                <div class="col-span-2 flex flex-col">
+                                    <span class="mb-1 pl-1">User ID</span>
+                                    <input type="text" id="filter-id" onkeyup="filterGrid()" class="w-full border border-gray-300 p-0.5 rounded focus:outline-none focus:border-blue-500 bg-white" placeholder="Filter...">
+                                </div>
+                                <div class="col-span-3 flex flex-col">
+                                    <span class="mb-1 pl-1">Name</span>
+                                    <input type="text" id="filter-name" onkeyup="filterGrid()" class="w-full border border-gray-300 p-0.5 rounded focus:outline-none focus:border-blue-500 bg-white" placeholder="Filter...">
+                                </div>
+                                <div class="col-span-2 flex flex-col">
+                                    <span class="mb-1 pl-1">Type</span>
+                                    <select id="filter-type" onchange="filterGrid()" class="w-full border border-gray-300 p-0.5 rounded focus:outline-none focus:border-blue-500 bg-white">
+                                        <option value="">All</option>
+                                        <option value="Crew">Crew</option>
+                                        <option value="Vessel">Vessel</option>
+                                        <option value="Office">Office</option>
+                                        <option value="Vessel &amp; Office">Vessel &amp; Office</option>
+                                    </select>
+                                </div>
+                                <div class="col-span-2 flex flex-col">
+                                    <span class="mb-1 pl-1">Rank</span>
+                                    <input type="text" id="filter-rank" onkeyup="filterGrid()" class="w-full border border-gray-300 p-0.5 rounded focus:outline-none focus:border-blue-500 bg-white" placeholder="Filter...">
+                                </div>
+                                <div class="col-span-3 flex flex-col">
+                                    <span class="mb-1 pl-1">E-Mail</span>
+                                    <input type="text" disabled="" class="w-full border border-gray-200 bg-gray-50 p-0.5 rounded" placeholder="">
+                                </div>
+                            </div>
+
+                            <!-- Data Rows -->
+                            <div id="data-rows" class="overflow-y-auto flex-grow bg-white"><div class="grid grid-cols-12 gap-1 px-1 py-1 border-b border-gray-100 hover:bg-blue-100 cursor-pointer text-xs items-center bg-white">
+                    <div class="col-span-2 truncate font-mono text-gray-600">00003833</div>
+                    <div class="col-span-3 truncate font-medium text-blue-800">CHRISTIAN HENDERSON MANALO</div>
+                    <div class="col-span-2 truncate">Crew</div>
+                    <div class="col-span-2 truncate">2ENG</div>
+                    <div class="col-span-3 truncate text-gray-400">c.manalo@example.com</div>
+                </div><div class="grid grid-cols-12 gap-1 px-1 py-1 border-b border-gray-100 hover:bg-blue-100 cursor-pointer text-xs items-center bg-gray-50">
+                    <div class="col-span-2 truncate font-mono text-gray-600">00006473</div>
+                    <div class="col-span-3 truncate font-medium text-blue-800">OWEN ARNOLD RAMOS</div>
+                    <div class="col-span-2 truncate">Crew</div>
+                    <div class="col-span-2 truncate">2OFF</div>
+                    <div class="col-span-3 truncate text-gray-400">o.ramos@example.com</div>
+                </div><div class="grid grid-cols-12 gap-1 px-1 py-1 border-b border-gray-100 hover:bg-blue-100 cursor-pointer text-xs items-center bg-white">
+                    <div class="col-span-2 truncate font-mono text-gray-600">00006935</div>
+                    <div class="col-span-3 truncate font-medium text-blue-800">ANDREA PAIGE PASCUA</div>
+                    <div class="col-span-2 truncate">Vessel</div>
+                    <div class="col-span-2 truncate">2ENG</div>
+                    <div class="col-span-3 truncate text-gray-400">a.pascua@example.com</div>
+                </div><div class="grid grid-cols-12 gap-1 px-1 py-1 border-b border-gray-100 hover:bg-blue-100 cursor-pointer text-xs items-center bg-gray-50">
+                    <div class="col-span-2 truncate font-mono text-gray-600">00007517</div>
+                    <div class="col-span-3 truncate font-medium text-blue-800">RONALDO MARIO COLE</div>
+                    <div class="col-span-2 truncate">Vessel</div>
+                    <div class="col-span-2 truncate">AB</div>
+                    <div class="col-span-3 truncate text-gray-400">r.cole@example.com</div>
+                </div><div class="grid grid-cols-12 gap-1 px-1 py-1 border-b border-gray-100 hover:bg-blue-100 cursor-pointer text-xs items-center bg-white">
+                    <div class="col-span-2 truncate font-mono text-gray-600">00007538</div>
+                    <div class="col-span-3 truncate font-medium text-blue-800">LEON MELVIN RAY</div>
+                    <div class="col-span-2 truncate">Office</div>
+                    <div class="col-span-2 truncate">OS</div>
+                    <div class="col-span-3 truncate text-gray-400">l.ray@example.com</div>
+                </div><div class="grid grid-cols-12 gap-1 px-1 py-1 border-b border-gray-100 hover:bg-blue-100 cursor-pointer text-xs items-center bg-gray-50">
+                    <div class="col-span-2 truncate font-mono text-gray-600">00007568</div>
+                    <div class="col-span-3 truncate font-medium text-blue-800">ROONEY SAM NELSON</div>
+                    <div class="col-span-2 truncate">Crew</div>
+                    <div class="col-span-2 truncate">AB</div>
+                    <div class="col-span-3 truncate text-gray-400">r.nelson@example.com</div>
+                </div><div class="grid grid-cols-12 gap-1 px-1 py-1 border-b border-gray-100 hover:bg-blue-100 cursor-pointer text-xs items-center bg-white">
+                    <div class="col-span-2 truncate font-mono text-gray-600">00007643</div>
+                    <div class="col-span-3 truncate font-medium text-blue-800">STAN ARTHUR SERGIO</div>
+                    <div class="col-span-2 truncate">Office</div>
+                    <div class="col-span-2 truncate">CPT</div>
+                    <div class="col-span-3 truncate text-gray-400">s.sergio@example.com</div>
+                </div><div class="grid grid-cols-12 gap-1 px-1 py-1 border-b border-gray-100 hover:bg-blue-100 cursor-pointer text-xs items-center bg-gray-50">
+                    <div class="col-span-2 truncate font-mono text-gray-600">00007688</div>
+                    <div class="col-span-3 truncate font-medium text-blue-800">BARRY JOHN ALONZO</div>
+                    <div class="col-span-2 truncate">Crew</div>
+                    <div class="col-span-2 truncate">AB</div>
+                    <div class="col-span-3 truncate text-gray-400">b.alonzo@example.com</div>
+                </div><div class="grid grid-cols-12 gap-1 px-1 py-1 border-b border-gray-100 hover:bg-blue-100 cursor-pointer text-xs items-center bg-white">
+                    <div class="col-span-2 truncate font-mono text-gray-600">00017388</div>
+                    <div class="col-span-3 truncate font-medium text-blue-800">BILLY BENSON BARTON</div>
+                    <div class="col-span-2 truncate">Crew</div>
+                    <div class="col-span-2 truncate">CPT</div>
+                    <div class="col-span-3 truncate text-gray-400">b.barton@example.com</div>
+                </div><div class="grid grid-cols-12 gap-1 px-1 py-1 border-b border-gray-100 hover:bg-blue-100 cursor-pointer text-xs items-center bg-gray-50">
+                    <div class="col-span-2 truncate font-mono text-gray-600">2ENG</div>
+                    <div class="col-span-3 truncate font-medium text-blue-800">Second Engineer</div>
+                    <div class="col-span-2 truncate">Vessel</div>
+                    <div class="col-span-2 truncate">-</div>
+                    <div class="col-span-3 truncate text-gray-400"></div>
+                </div><div class="grid grid-cols-12 gap-1 px-1 py-1 border-b border-gray-100 hover:bg-blue-100 cursor-pointer text-xs items-center bg-white">
+                    <div class="col-span-2 truncate font-mono text-gray-600">ACE</div>
+                    <div class="col-span-3 truncate font-medium text-blue-800">Ace Ventura</div>
+                    <div class="col-span-2 truncate">Vessel &amp; Office</div>
+                    <div class="col-span-2 truncate">-</div>
+                    <div class="col-span-3 truncate text-gray-400"></div>
+                </div><div class="grid grid-cols-12 gap-1 px-1 py-1 border-b border-gray-100 hover:bg-blue-100 cursor-pointer text-xs items-center bg-gray-50">
+                    <div class="col-span-2 truncate font-mono text-gray-600">ADMIN</div>
+                    <div class="col-span-3 truncate font-medium text-blue-800">Administrator</div>
+                    <div class="col-span-2 truncate">Vessel &amp; Office</div>
+                    <div class="col-span-2 truncate">-</div>
+                    <div class="col-span-3 truncate text-gray-400">admin@system.com</div>
+                </div><div class="grid grid-cols-12 gap-1 px-1 py-1 border-b border-gray-100 hover:bg-blue-100 cursor-pointer text-xs items-center bg-white">
+                    <div class="col-span-2 truncate font-mono text-gray-600">AM</div>
+                    <div class="col-span-3 truncate font-medium text-blue-800">ACCOUNTS MANAGER</div>
+                    <div class="col-span-2 truncate">Office</div>
+                    <div class="col-span-2 truncate">-</div>
+                    <div class="col-span-3 truncate text-gray-400">accounts@system.com</div>
+                </div></div>
+
+                            <!-- Status Bar -->
+                            <div class="bg-gray-200 p-1 border-t border-gray-300 text-xs flex justify-between items-center">
+                                <div class="flex items-center space-x-2">
+                                    <span>Record:</span>
+                                    <div class="flex space-x-1">
+                                        <button class="px-1 bg-gray-300 hover:bg-gray-400 rounded">|◀</button>
+                                        <button class="px-1 bg-gray-300 hover:bg-gray-400 rounded">◀</button>
+                                        <span id="record-count" class="bg-white px-2 border border-gray-300">13</span>
+                                        <button class="px-1 bg-gray-300 hover:bg-gray-400 rounded">▶</button>
+                                        <button class="px-1 bg-gray-300 hover:bg-gray-400 rounded">▶|</button>
+                                    </div>
+                                </div>
+                                <span>Filter: Off</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- User Detail Modal (Hidden) -->
+                <div id="detail-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center">
+                    <div class="bg-white rounded-lg shadow-2xl w-full max-w-2xl overflow-hidden animate-pop-in">
+                        <div class="bg-gradient-to-r from-blue-600 to-blue-500 text-white p-3 flex justify-between items-center">
+                            <h3 id="modal-title" class="font-bold">User Details</h3>
+                            <button onclick="closeModal()" class="text-white hover:text-red-200 text-xl font-bold">×</button>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex space-x-4 mb-4 border-b border-gray-200 pb-2">
+                                <button class="text-blue-600 font-bold border-b-2 border-blue-600 pb-1">General</button>
+                                <button class="text-gray-500 hover:text-blue-500 pb-1">Privileges</button>
+                                <button class="text-gray-500 hover:text-blue-500 pb-1">Roles (1)</button>
+                                <button class="text-gray-500 hover:text-blue-500 pb-1">Password</button>
+                            </div>
+                            
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold text-gray-500 mb-1">User ID</label>
+                                    <input id="modal-id" type="text" class="w-full bg-gray-100 border border-gray-300 rounded p-1 text-sm" readonly="">
+                                </div>
+                                <div class="flex items-center mt-6">
+                                    <input type="checkbox" class="mr-2 h-4 w-4">
+                                    <label class="text-sm text-gray-700">Deactivate</label>
+                                </div>
+                                <div class="col-span-2">
+                                    <label class="block text-xs font-bold text-gray-500 mb-1">Name</label>
+                                    <input id="modal-name" type="text" class="w-full border border-gray-300 rounded p-1 text-sm focus:border-blue-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-gray-500 mb-1">First Name</label>
+                                    <input id="modal-firstname" type="text" class="w-full border border-gray-300 rounded p-1 text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-gray-500 mb-1">Last Name</label>
+                                    <input id="modal-lastname" type="text" class="w-full border border-gray-300 rounded p-1 text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-gray-500 mb-1">Type</label>
+                                    <input id="modal-type" type="text" class="w-full bg-gray-100 border border-gray-300 rounded p-1 text-sm" readonly="">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-gray-500 mb-1">Rank</label>
+                                    <input id="modal-rank" type="text" class="w-full bg-gray-100 border border-gray-300 rounded p-1 text-sm" readonly="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-gray-100 p-3 flex justify-end space-x-2">
+                            <button onclick="closeModal()" class="px-4 py-2 bg-gray-300 hover:bg-gray-400 text-gray-700 rounded text-sm">Cancel</button>
+                            <button onclick="closeModal()" class="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded text-sm shadow">Save</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-4 p-4 bg-yellow-50 border border-yellow-200 rounded text-sm text-yellow-800">
+                    <strong>💡 เคล็ดลับการจำลอง:</strong> ลองพิมพ์คำว่า <strong>"Crew"</strong> ในช่อง Type หรือ <strong>"0000"</strong> ในช่อง ID แล้วกด Enter (หรือพิมพ์ไปเรื่อยๆ) เพื่อดูการกรองข้อมูลแบบ Real-time
+                </div>
+            </div>
+
+            <!-- SECTION 3: ANALYSIS (Data Charts) -->
+            <div id="view-analysis" class="view-section hidden space-y-6">
+                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-green-500">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-2">วิเคราะห์ข้อมูลผู้ใช้ (User Data Analysis)</h2>
+                    <p class="text-gray-600">
+                        ส่วนนี้แสดงภาพรวมเชิงลึกของข้อมูลผู้ใช้ที่พบในรายงาน ช่วยให้เห็นโครงสร้างบุคลากรและการจัดสรรสิทธิ์ในระบบ
+                        (ข้อมูลอ้างอิงจากตัวอย่างในเอกสาร Source Report)
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <!-- Chart 1: User Type Distribution -->
+                    <div class="bg-white p-4 rounded-lg shadow-md flex flex-col">
+                        <h3 class="font-bold text-lg text-gray-700 mb-4 border-b pb-2">สัดส่วนประเภทผู้ใช้ (User Type Distribution)</h3>
+                        <div class="flex-grow flex items-center justify-center bg-gray-50 rounded-lg p-2">
+                            <div class="chart-container">
+                                <canvas id="typeChart"></canvas>
+                            </div>
+                        </div>
+                        <p class="mt-4 text-sm text-gray-500 italic">
+                            กราฟแสดงให้เห็นว่าผู้ใช้ส่วนใหญ่ในตัวอย่างข้อมูลคือกลุ่ม "Crew" (ลูกเรือ) และ "Office" (สำนักงาน) ซึ่งสะท้อนถึงโครงสร้างการจัดการเรือ
+                        </p>
+                    </div>
+
+                    <!-- Chart 2: Rank Analysis -->
+                    <div class="bg-white p-4 rounded-lg shadow-md flex flex-col">
+                        <h3 class="font-bold text-lg text-gray-700 mb-4 border-b pb-2">การกระจายตามตำแหน่ง (Rank Analysis)</h3>
+                        <div class="flex-grow flex items-center justify-center bg-gray-50 rounded-lg p-2">
+                            <div class="chart-container">
+                                <canvas id="rankChart"></canvas>
+                            </div>
+                        </div>
+                        <p class="mt-4 text-sm text-gray-500 italic">
+                            แสดงความหลากหลายของตำแหน่งในระบบ เช่น 2ENG (Second Engineer), CPT (Captain) และ AB (Able Seaman)
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Stats Summary Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="bg-blue-600 text-white p-4 rounded-lg shadow">
+                        <div class="text-3xl font-bold" id="stat-total">0</div>
+                        <div class="text-blue-200 text-sm uppercase tracking-wide">Total Users Loaded</div>
+                    </div>
+                    <div class="bg-indigo-600 text-white p-4 rounded-lg shadow">
+                        <div class="text-3xl font-bold" id="stat-crew">0</div>
+                        <div class="text-indigo-200 text-sm uppercase tracking-wide">Crew Members</div>
+                    </div>
+                    <div class="bg-teal-600 text-white p-4 rounded-lg shadow">
+                        <div class="text-3xl font-bold" id="stat-office">0</div>
+                        <div class="text-teal-200 text-sm uppercase tracking-wide">Office Staff</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION 4: HELP (Topics List) -->
+            <div id="view-help" class="view-section hidden space-y-6">
+                <div class="bg-white p-6 rounded-lg shadow-sm border-l-4 border-purple-500">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-2">หัวข้อช่วยเหลือที่เกี่ยวข้อง (Related Help Topics)</h2>
+                    <p class="text-gray-600">
+                        รายการหัวข้อเพิ่มเติมที่ระบบแนะนำสำหรับการเรียนรู้ต่อเนื่อง (อ้างอิงจากหน้าจอ HELP ในเอกสาร)
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow overflow-hidden">
+                    <div class="p-4 bg-gray-100 border-b border-gray-200">
+                        <input type="text" id="help-search" onkeyup="filterHelp()" placeholder="ค้นหาหัวข้อช่วยเหลือ... (เช่น Create, Print, Vessel)" class="w-full border border-gray-300 rounded p-2 focus:border-blue-500 outline-none">
+                    </div>
+                    <ul id="help-list" class="divide-y divide-gray-200">
+                        <!-- Help items populated by JS -->
+                    </ul>
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-gray-800 text-gray-400 p-6 text-center text-sm">
+            <p>© 2025 Interactive Training Module. Generated based on "Searching for a User.pdf".</p>
+            <p class="mt-2">SPA Design for Educational Purposes Only.</p>
+        </footer>
+    </div>
+
+    <script>
+        // --- DATA STORAGE (Extracted from PDF Screenshot) ---
+        const usersData = [
+            { id: "00003833", name: "CHRISTIAN HENDERSON MANALO", first: "CHRISTIAN", last: "MANALO", type: "Crew", rank: "2ENG", email: "c.manalo@example.com" },
+            { id: "00006473", name: "OWEN ARNOLD RAMOS", first: "OWEN", last: "RAMOS", type: "Crew", rank: "2OFF", email: "o.ramos@example.com" },
+            { id: "00006935", name: "ANDREA PAIGE PASCUA", first: "ANDREA", last: "PASCUA", type: "Vessel", rank: "2ENG", email: "a.pascua@example.com" },
+            { id: "00007517", name: "RONALDO MARIO COLE", first: "RONALDO", last: "COLE", type: "Vessel", rank: "AB", email: "r.cole@example.com" },
+            { id: "00007538", name: "LEON MELVIN RAY", first: "LEON", last: "RAY", type: "Office", rank: "OS", email: "l.ray@example.com" },
+            { id: "00007568", name: "ROONEY SAM NELSON", first: "ROONEY", last: "NELSON", type: "Crew", rank: "AB", email: "r.nelson@example.com" },
+            { id: "00007643", name: "STAN ARTHUR SERGIO", first: "STAN", last: "SERGIO", type: "Office", rank: "CPT", email: "s.sergio@example.com" },
+            { id: "00007688", name: "BARRY JOHN ALONZO", first: "BARRY", last: "ALONZO", type: "Crew", rank: "AB", email: "b.alonzo@example.com" },
+            { id: "00017388", name: "BILLY BENSON BARTON", first: "BILLY", last: "BARTON", type: "Crew", rank: "CPT", email: "b.barton@example.com" },
+            { id: "2ENG", name: "Second Engineer", first: "", last: "", type: "Vessel", rank: "", email: "" },
+            { id: "ACE", name: "Ace Ventura", first: "Ace", last: "Ventura", type: "Vessel & Office", rank: "", email: "" },
+            { id: "ADMIN", name: "Administrator", first: "Admin", last: "", type: "Vessel & Office", rank: "", email: "admin@system.com" },
+            { id: "AM", name: "ACCOUNTS MANAGER", first: "ACCOUNTS", last: "MANAGER", type: "Office", rank: "", email: "accounts@system.com" }
+        ];
+
+        const helpTopics = [
+            "Create a New User", "Delete a User", "Grant Access Rights to a User", 
+            "Revoke Access Rights from a User", "Assign a Role to a User", "Print a User Report",
+            "Learn About Vessels", "Learn About the Register Explorer", "Learn About Managing Users",
+            "Learn About Managing Roles", "Learn About Component Groups", "Learn About Distribution Groups",
+            "Learn About Procurement Setup - Options", "Learn About Procurement Setup - Approval Setup",
+            "Learn About Procurement Setup - Monetary Levels", "Learn about Gateway Configuration",
+            "Learn about the Out of Office Assistant", "Use the Address Browser",
+            "Learn About the Reports Explorer", "Learn About the Reports Generator", "Learn About Administration"
+        ];
+
+        // --- STATE MANAGEMENT ---
+        let isFindActive = false;
+
+        // --- CORE NAVIGATION ---
+        function switchTab(tabId) {
+            // Update Tab Styles
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('text-blue-600', 'border-blue-600');
+                btn.classList.add('text-gray-500', 'border-transparent');
+            });
+            const activeBtn = document.getElementById(`nav-${tabId}`);
+            activeBtn.classList.remove('text-gray-500', 'border-transparent');
+            activeBtn.classList.add('text-blue-600', 'border-blue-600');
+
+            // Update View Visibility
+            document.querySelectorAll('.view-section').forEach(view => {
+                view.classList.add('hidden');
+            });
+            const activeView = document.getElementById(`view-${tabId}`);
+            activeView.classList.remove('hidden');
+            activeView.classList.add('animate-fade-in');
+
+            // Init specific view logic
+            if (tabId === 'analysis') {
+                initCharts();
+                updateStats();
+            } else if (tabId === 'help') {
+                renderHelpList();
+            }
+        }
+
+        // --- SIMULATION LOGIC ---
+        function toggleFind() {
+            isFindActive = !isFindActive;
+            const overlay = document.getElementById('grid-overlay');
+            const content = document.getElementById('grid-content');
+            const btn = document.getElementById('sim-find-btn');
+
+            if (isFindActive) {
+                // Show Grid
+                overlay.classList.add('hidden');
+                content.classList.remove('opacity-20', 'pointer-events-none');
+                btn.classList.add('bg-yellow-200', 'border-yellow-400', 'ring-2', 'ring-yellow-400'); // Active state
+                renderGrid(usersData);
+            } else {
+                // Hide Grid
+                overlay.classList.remove('hidden');
+                content.classList.add('opacity-20', 'pointer-events-none');
+                btn.classList.remove('bg-yellow-200', 'border-yellow-400', 'ring-2', 'ring-yellow-400');
+            }
+        }
+
+        function renderGrid(data) {
+            const container = document.getElementById('data-rows');
+            container.innerHTML = '';
+            document.getElementById('record-count').innerText = data.length;
+
+            if (data.length === 0) {
+                container.innerHTML = '<div class="p-4 text-center text-gray-500 italic">No records found matching criteria.</div>';
+                return;
+            }
+
+            data.forEach((user, index) => {
+                const row = document.createElement('div');
+                row.className = `grid grid-cols-12 gap-1 px-1 py-1 border-b border-gray-100 hover:bg-blue-100 cursor-pointer text-xs items-center ${index % 2 === 0 ? 'bg-white' : 'bg-gray-50'}`;
+                row.onclick = () => openModal(user);
+                
+                row.innerHTML = `
+                    <div class="col-span-2 truncate font-mono text-gray-600">${user.id}</div>
+                    <div class="col-span-3 truncate font-medium text-blue-800">${user.name}</div>
+                    <div class="col-span-2 truncate">${user.type}</div>
+                    <div class="col-span-2 truncate">${user.rank || '-'}</div>
+                    <div class="col-span-3 truncate text-gray-400">${user.email}</div>
+                `;
+                container.appendChild(row);
+            });
+        }
+
+        function filterGrid() {
+            if (!isFindActive) return;
+
+            const idFilter = document.getElementById('filter-id').value.toLowerCase();
+            const nameFilter = document.getElementById('filter-name').value.toLowerCase();
+            const typeFilter = document.getElementById('filter-type').value;
+            const rankFilter = document.getElementById('filter-rank').value.toLowerCase();
+
+            const filtered = usersData.filter(user => {
+                return user.id.toLowerCase().includes(idFilter) &&
+                       user.name.toLowerCase().includes(nameFilter) &&
+                       (typeFilter === "" || user.type === typeFilter) &&
+                       (user.rank.toLowerCase().includes(rankFilter));
+            });
+
+            renderGrid(filtered);
+        }
+
+        // --- MODAL LOGIC ---
+        function openModal(user) {
+            document.getElementById('modal-id').value = user.id;
+            document.getElementById('modal-name').value = user.name;
+            document.getElementById('modal-firstname').value = user.first || '';
+            document.getElementById('modal-lastname').value = user.last || '';
+            document.getElementById('modal-type').value = user.type;
+            document.getElementById('modal-rank').value = user.rank;
+            document.getElementById('modal-title').innerText = `User-${user.id}: ${user.name}`;
+            
+            document.getElementById('detail-modal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('detail-modal').classList.add('hidden');
+        }
+
+        // --- HELP LOGIC ---
+        function renderHelpList() {
+            const list = document.getElementById('help-list');
+            list.innerHTML = ''; // clear first
+            helpTopics.forEach(topic => {
+                const li = document.createElement('li');
+                li.className = "p-4 hover:bg-blue-50 cursor-pointer flex items-center";
+                li.innerHTML = `<span class="text-blue-500 mr-2">📘</span> <span class="text-gray-700">${topic}</span>`;
+                list.appendChild(li);
+            });
+        }
+
+        function filterHelp() {
+            const query = document.getElementById('help-search').value.toLowerCase();
+            const items = document.querySelectorAll('#help-list li');
+            items.forEach(item => {
+                const text = item.innerText.toLowerCase();
+                item.style.display = text.includes(query) ? 'flex' : 'none';
+            });
+        }
+
+        // --- ANALYSIS LOGIC (Chart.js) ---
+        let chartsInitialized = false;
+
+        function updateStats() {
+            document.getElementById('stat-total').innerText = usersData.length;
+            document.getElementById('stat-crew').innerText = usersData.filter(u => u.type === 'Crew').length;
+            document.getElementById('stat-office').innerText = usersData.filter(u => u.type === 'Office').length;
+        }
+
+        function initCharts() {
+            if (chartsInitialized) return;
+            
+            // Prepare Data
+            const typeCounts = {};
+            const rankCounts = {};
+            
+            usersData.forEach(u => {
+                typeCounts[u.type] = (typeCounts[u.type] || 0) + 1;
+                if(u.rank) rankCounts[u.rank] = (rankCounts[u.rank] || 0) + 1;
+            });
+
+            // Chart 1: Type (Doughnut)
+            const ctxType = document.getElementById('typeChart').getContext('2d');
+            new Chart(ctxType, {
+                type: 'doughnut',
+                data: {
+                    labels: Object.keys(typeCounts),
+                    datasets: [{
+                        data: Object.values(typeCounts),
+                        backgroundColor: ['#3B82F6', '#10B981', '#F59E0B', '#6366F1'],
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'bottom' }
+                    }
+                }
+            });
+
+            // Chart 2: Rank (Bar)
+            const ctxRank = document.getElementById('rankChart').getContext('2d');
+            new Chart(ctxRank, {
+                type: 'bar',
+                data: {
+                    labels: Object.keys(rankCounts),
+                    datasets: [{
+                        label: 'Number of Users',
+                        data: Object.values(rankCounts),
+                        backgroundColor: '#60A5FA',
+                        borderRadius: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: { beginAtZero: true, ticks: { stepSize: 1 } }
+                    },
+                    plugins: {
+                        legend: { display: false }
+                    }
+                }
+            });
+
+            chartsInitialized = true;
+        }
+
+        // Init simulation grid on load (but hidden)
+        renderGrid(usersData);
+
+    </script>
+
+    <style>
+        @keyframes fade-in {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fade-in 0.3s ease-out forwards;
+        }
+        @keyframes pop-in {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        .animate-pop-in {
+            animation: pop-in 0.2s ease-out forwards;
+        }
+    </style>
+
+</body></html>
